@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASS:guest}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:chave-secreta-super-segura-para-desenvolvimento-com-256-bits-minimo}
+    expiration-ms: 86400000
+  rabbitmq:
+    perguntas-exchange: perguntas.exchange
+    perguntas-queue: perguntas.queue
+    perguntas-routing-key: perguntas.routing.key
+    respostas-exchange: respostas.exchange
+    respostas-queue: respostas.queue
+    respostas-routing-key: respostas.routing.key

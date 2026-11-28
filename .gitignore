@@ -1,0 +1,29 @@
+# Variáveis de ambiente e segredos
+.env
+.env.*
+*.env
+application-local.yml
+application-local.properties
+application-secret.yml
+
+# Maven / Java
+target/
+*.jar
+*.war
+*.ear
+*.class
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs e SO
+*.log
+.DS_Store
+Thumbs.db
